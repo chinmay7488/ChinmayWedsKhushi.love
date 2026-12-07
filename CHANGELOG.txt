@@ -1,3 +1,10 @@
+[2026-12-07] - Remove Countdown from the Navigation Bar
+------------------------------------------------------
+
+NAVIGATION
+  - Removed the mini countdown display from the navigation bar
+  - Kept the countdown in the hero section
+
 [2026-11-24] - Set Hastamelap Countdown to 2:00 PM
 --------------------------------------------------
 

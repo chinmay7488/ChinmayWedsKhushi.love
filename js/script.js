@@ -249,7 +249,6 @@ function initCountdown() {
   const stage2TimerCaption = $('#countdown-stage2-timer-caption');
   const stage3TimerCaption = $('#countdown-stage3-timer-caption');
   const married = $('#hcb-married-card');
-  const nav = ['nav-cd-days', 'nav-cd-hrs', 'nav-cd-mins', 'nav-cd-secs'].map(id => document.getElementById(id));
   const banner = ['cbt-days', 'cbt-hours', 'cbt-mins', 'cbt-secs'].map(id => document.getElementById(id));
   const hero = ['cd-days', 'cd-hours', 'cd-mins', 'cd-secs'].map(id => document.getElementById(id));
   const heroText = (key, fallback) => {
@@ -327,7 +326,7 @@ function initCountdown() {
     const target = stage === 1 ? originalCountdownTarget : start;
     const diff = Math.max(0, target - now);
     const values = [Math.floor(diff / 86400000), pad(Math.floor(diff / 3600000) % 24), pad(Math.floor(diff / 60000) % 60), pad(Math.floor(diff / 1000) % 60)];
-    [hero, banner, nav].forEach(group => group.forEach((el, i) => { if (el) el.textContent = values[i]; }));
+    [hero, banner].forEach(group => group.forEach((el, i) => { if (el) el.textContent = values[i]; }));
   };
   update();
   setInterval(update, 1000);
